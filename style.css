@@ -1,16 +1,16 @@
 :root {
   --escala-cartao: 1;
   --tamanho-fonte: calc(1.15rem * var(--escala-cartao));
-  --fundo: #f4f1ea;
-  --superficie: #fffdf8;
-  --texto: #20343b;
-  --texto-suave: #52646a;
-  --azul: #236477;
-  --azul-claro: #dceff0;
-  --amarelo: #f1c75b;
-  --cor-frente-cartao: #e7f2ef;
-  --cor-verso-cartao: #fff0d8;
-  --borda: #b8d0cd;
+  --fundo: #f5f7fa;
+  --superficie: #ffffff;
+  --texto: #17202a;
+  --texto-suave: #405466;
+  --azul: #005a9c;
+  --azul-claro: #e8f1f8;
+  --amarelo: #b45309;
+  --cor-frente-cartao: #eaf4fb;
+  --cor-verso-cartao: #fff3e0;
+  --borda: #7890a6;
 }
 
 * { box-sizing: border-box; }
@@ -65,8 +65,9 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px
 footer p, footer span { margin: 0; }
 footer span { color: #e7d795; }
 .texto-leitor-tela { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
-body.protanopia { --azul: #245b83; --azul-claro: #e1edf2; --amarelo: #d28b2d; --cor-frente-cartao: #e5f0f4; --cor-verso-cartao: #f8ead2; }
-body.tritanopia { --azul: #664b75; --azul-claro: #eee5f1; --amarelo: #e47d67; --cor-frente-cartao: #eee8f2; --cor-verso-cartao: #f9e2da; }
+body.protanopia { --azul: #005a9c; --azul-claro: #e8f1f8; --amarelo: #b45309; --cor-frente-cartao: #eaf4fb; --cor-verso-cartao: #fff3e0; }
+body.deuteranopia { --azul: #174a6e; --azul-claro: #e5f0f7; --amarelo: #a64b00; --cor-frente-cartao: #e7f2fa; --cor-verso-cartao: #fff0df; }
+body.tritanopia { --azul: #315b8a; --azul-claro: #e8eef8; --amarelo: #8f2d63; --cor-frente-cartao: #edf2fb; --cor-verso-cartao: #f9e7f0; }
 body.monocromatico { --fundo: #f2f2f2; --superficie: #fff; --texto: #111; --texto-suave: #444; --azul: #222; --azul-claro: #eee; --amarelo: #777; --cor-frente-cartao: #eee; --cor-verso-cartao: #fff; --borda: #555; }
 @media (max-width: 680px) { .cabecalho, .apresentacao, .painel-cores, .cabecalho-secao, footer { align-items: flex-start; flex-direction: column; } .cabecalho { gap: 16px; } .opcoes-topo, .opcoes-cores { width: 100%; justify-content: space-between; } .selo-acessivel { width: 100%; } .painel-cores { padding: 16px; } .opcoes-cores { justify-content: flex-start; } .area-cartoes { padding-top: 54px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }

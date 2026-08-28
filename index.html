@@ -3,7 +3,7 @@
   <head> 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Flashcards de Mitos e Verdades</title>
+    <title>Flashcards IFA</title>
     <!-- Conecta o arquivo de estilos (CSS) a esta página -->
     <link rel="stylesheet" href="style.css" />
   </head> 
@@ -29,10 +29,11 @@
           <strong>Personalize a leitura</strong>
         </div>
         <div class="opcoes-cores">
-          <button onclick="mudarTema('padrao')">Padrão suave</button>
-          <button onclick="mudarTema('protanopia')">Azul e âmbar</button>
-          <button onclick="mudarTema('tritanopia')">Rosa e azul</button>
-          <button onclick="mudarTema('monocromatico')">Preto e branco</button>
+          <button type="button" onclick="mudarTema('padrao')">Padrão acessível</button>
+          <button type="button" onclick="mudarTema('protanopia')">Modo Protanopia</button>
+          <button type="button" onclick="mudarTema('deuteranopia')">Modo Deuteranopia</button>
+          <button type="button" onclick="mudarTema('tritanopia')">Modo Tritanopia</button>
+          <button type="button" onclick="mudarTema('monocromatico')">Preto e branco</button>
         </div>
       </section>
 
@@ -48,28 +49,29 @@
           <section class="grupo-cartoes" aria-labelledby="titulo-robotica">
             <div class="grupo-cabecalho"><h3 id="titulo-robotica">Robótica</h3><span>5 cartões</span></div>
             <div class="grade-cartoes">
-              <article class="cartao" tabindex="0" aria-label="Robótica: o que é um robô?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">01</span><span class="categoria">Robótica</span><p>O que é um robô?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>É uma máquina programável que realiza tarefas.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Robótica: sensores"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">02</span><span class="categoria">Robótica</span><p>Para que servem os sensores?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Eles percebem informações do ambiente.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Robótica: atuadores"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">03</span><span class="categoria">Robótica</span><p>O que são atuadores?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>São componentes que produzem movimento.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Robótica: inteligência artificial"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">04</span><span class="categoria">Robótica</span><p>Todo robô usa inteligência artificial?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Não. Muitos seguem apenas instruções fixas.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Robótica: robôs colaborativos"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">05</span><span class="categoria">Robótica</span><p>O que é um robô colaborativo?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>É projetado para trabalhar perto de pessoas.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Robótica: o que significa RGB?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">01</span><span class="categoria">Robótica</span><p>O que significa RGB?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Vermelho, verde e azul.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Robótica: como o LED RGB produz diferentes cores?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">02</span><span class="categoria">Robótica</span><p>Como o LED RGB produz diferentes cores?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Combinando diferentes intensidades de vermelho, verde e azul.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Robótica: qual cor é obtida ao combinar vermelho e verde?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">03</span><span class="categoria">Robótica</span><p>Qual cor é obtida ao combinar vermelho e verde?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Amarelo.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Robótica: o que acontece quando os três canais RGB estão na intensidade máxima?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">04</span><span class="categoria">Robótica</span><p>O que acontece quando os três canais RGB estão na intensidade máxima?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>O LED produz luz branca.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Robótica: qual é a função do PWM em um LED RGB?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">05</span><span class="categoria">Robótica</span><p>Qual é a função do PWM em um LED RGB?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Controlar a intensidade de cada cor.</p></div></div></article>
             </div>
           </section>
 
           <section class="grupo-cartoes" aria-labelledby="titulo-programacao">
             <div class="grupo-cabecalho"><h3 id="titulo-programacao">Programação</h3><span>6 cartões</span></div>
             <div class="grade-cartoes">
-              <article class="cartao" tabindex="0" aria-label="Programação: algoritmo"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">01</span><span class="categoria">Programação</span><p>O que é um algoritmo?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Uma sequência organizada para resolver um problema.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Programação: variável"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">02</span><span class="categoria">Programação</span><p>O que é uma variável?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Um espaço que guarda um valor que pode mudar.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Programação: laço"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">03</span><span class="categoria">Programação</span><p>Para que serve um laço?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Para repetir um conjunto de instruções.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Programação: condição"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">04</span><span class="categoria">Programação</span><p>O que uma condição verifica?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Se algo é verdadeiro ou falso.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Programação: função"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">05</span><span class="categoria">Programação</span><p>O que é uma função?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Um bloco reutilizável que executa uma tarefa.</p></div></div></article>
-              <article class="cartao" tabindex="0" aria-label="Programação: depuração"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">06</span><span class="categoria">Programação</span><p>O que é depuração?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>É encontrar e corrigir erros no código.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: algoritmo"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">01</span><span class="categoria">Programação</span><p>Qual é o nome do grupo formado por Marisa Monte, Arnaldo Antunes e Carlinhos Brown?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Tribalistas.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: variável"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">02</span><span class="categoria">Programação</span><p>  Marisa Monte quase seguiu carreira na ópera? </div><div class="cartao-verso"><h3>Resposta</h3><p>Antes de se tornar uma das maiores cantoras da MPB, Marisa Monte estudou canto lírico, uma técnica vocal utilizada na música clássica e na ópera..</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: laço"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">03</span><span class="categoria">Programação</span><p>Curiosidade sobre tartarugas.</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Tartarugas do rio mary respiram pela cloaca, essas espécies possuem estruturas cheias de vasos sanguíneos, por isso ficam dias de baixo d’água sem precisar subir para respirar.
+.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: condição"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">04</span><span class="categoria">Programação</span><p>Por que Mark Jefferson fotografava suas vítimas?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Por ter uma obsessão doentia em registrar a vulnerabilidade e a perda da inocência de suas vítimas..</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: função"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">05</span><span class="categoria">Programação</span><p>Qual o significado das borboletas no jogo Life Is Strange?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>Representam o efeito borboleta, mostrando como pequenas escolhas podem gerar grandes consequências e mudar o rumo da história.</p></div></div></article>
+              <article class="cartao" tabindex="0" aria-label="Programação: depuração"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">06</span><span class="categoria">Programação</span><p>Curiosidade sobre sociedade dos poetas mortos, você sabia?</p></div><div class="cartao-verso"><h3>Resposta</h3><p> "O Captain! My Captain!": A cena em que os alunos sobem nas bancadas para homenagear o professor Keating demorou dias para ser gravada para capturar os ângulos e as reações perfeitas de cada personagem.</p></div></div></article>
             </div>
           </section>
 
           <section class="grupo-cartoes" aria-labelledby="titulo-fisica">
-            <div class="grupo-cabecalho"><h3 id="titulo-fisica">Física</h3><span>5 cartões</span></div>
+            <div class="grupo-cabecalho"><h3 id="titulo-fisica">Física e Tecnociência</h3><span>5 cartões</span></div>
             <div class="grade-cartoes">
               <article class="cartao" tabindex="0" aria-label="Física: o que é miopia?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">01</span><span class="categoria">Física</span><p>O que é miopia?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>É uma anomalia em que a pessoa consegue enxergar objetos próximos com clareza, mas tem dificuldade para enxergar objetos distantes.</p></div></div></article>
               <article class="cartao" tabindex="0" aria-label="Física: o que é hipermetropia?"><div class="cartao-interno"><div class="cartao-frente"><span class="numero-cartao">02</span><span class="categoria">Física</span><p>O que é hipermetropia?</p></div><div class="cartao-verso"><h3>Resposta</h3><p>É uma alteração em que a pessoa geralmente apresenta dificuldade para enxergar objetos próximos com nitidez.</p></div></div></article>
@@ -83,7 +85,7 @@
     </main>
 
     <footer>
-      <p>Projeto feito por Professora Rhaissa</p>
+      <p>Projeto feito por Fabian, Lavinia, Maria Valentina e Thais.</p>
       <span>Aprender também é conferir.</span>
     </footer>
     
