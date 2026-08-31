@@ -29,12 +29,22 @@ cores padrão pelas paletas acessíveis configuradas no CSS.
 ================================================== 
 */
 function mudarTema(nomeDoTema) {
-  
+  const temasMapeados = {
+    padrao: '',
+    protanopia: 'protanopia',
+    deuteranopia: 'deuteranopia',
+    tritanopia: 'tritanopia',
+    monocromacia: 'monocromatico',
+    monocromatico: 'monocromatico'
+  };
+
   // Reseta a classe do body para evitar conflitos (ex: não sobrepor dois filtros ao mesmo tempo)
   document.body.className = '';
-  
+
+  const temaAplicado = temasMapeados[nomeDoTema] || '';
+
   // Se o usuário clicou em algo diferente de "Padrão", aplica a classe correspondente
-  if (nomeDoTema !== 'padrao') {
-    document.body.classList.add(nomeDoTema);
+  if (temaAplicado) {
+    document.body.classList.add(temaAplicado);
   }
 }
